@@ -1,0 +1,40 @@
+ДАСГАЛ: createElement ба appendChild
+
+1. Нэг элемент нэмэх
+   HTML: <ul id="fruits"></ul>
+   Хуудас нээгдэхэд "Алим" гэсэн li-г жагсаалтад нэм.
+   Үр дүн: • Алим
+
+2. Функцээр 3 элемент нэмэх
+   HTML: <ul id="colors"></ul>
+   addColor(name) функц бич: шинэ li үүсгээд colors руу нэмнэ.
+   Функцийг 3 удаа дууд: "Улаан", "Ногоон", "Цэнхэр".
+   Үр дүн: • Улаан • Ногоон • Цэнхэр
+
+3. Товч дарах бүрт мөр нэмэх
+   HTML: <button id="addBtn">Нэмэх</button>
+         <ul id="list"></ul>
+   Товч дарах бүрт "Мөр 1", "Мөр 2", "Мөр 3"... гэсэн li нэм.
+   Зөвлөгөө: let n = 0; дарах бүрт n += 1
+
+4. Input-ийн утгыг жагсаалтад нэмэх
+   HTML: <input id="nameInput">
+         <button id="nameBtn">Нэмэх</button>
+         <ul id="names"></ul>
+   Бичсэн нэрийг li болгож нэм. Хоосон бол юу ч нэмэхгүй.
+   Нэмсний дараа input хоосорно.
+
+5. Карт үүсгэх (элемент доторх элемент)
+   HTML: <div id="cards"></div>
+   addCard(title, text) функц бич:
+   - div үүсгээд "card" class өг
+   - дотор нь h3 (title) ба p (text) үүсгэж нэм
+   - div-ийг cards руу нэм
+   addCard("Муур", "Гэрийн тэжээвэр амьтан") гэж дууд.
+
+6. BONUS: Устгах товчтой жагсаалт
+   HTML: <input id="taskInput">
+         <button id="taskBtn">Нэмэх</button>
+         <ul id="tasks"></ul>
+   Ажил нэмэх бүрт li дотор ✕ товч үүсгэ.
+   ✕ дарахад тэр li устана (remove).
